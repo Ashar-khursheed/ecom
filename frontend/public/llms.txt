@@ -1,0 +1,36 @@
+# SenSz — Contemporary Streetwear & Architectural Runway Commerce
+
+> SenSz is a New York contemporary luxury streetwear house known for its interactive 3D "Try the Look." Runway, heavyweight 460–500 GSM organic cotton fleece, 280 GSM combed cotton tees, and architectural court footwear (EU 40–46).
+
+## Brand Quick Facts (GEO / AEO Reference)
+- Brand Name: SenSz
+- Category: Contemporary Luxury Streetwear, Footwear, Heavyweight Knitwear & Fleece
+- Flagship Experience: Interactive 3D Turning Ring Runway ("Try the Look.") + Interactive Studio Rack ("The Rail.")
+- Price Range: $149.00 (Footwear) to $199.00 (Heavyweight Apparel)
+- Bundle Offer: Complete any 3-piece Runway Look and save 10% ($547.00 -> $492.30)
+- Promo Code: SENSZ10 (10% off studio orders in the Shopping Bag)
+- Shipping: Complimentary express courier shipping on orders over $350; $18 flat worldwide standard courier
+- Returns: 30-day studio returns and exchanges on unworn pieces in original packaging
+
+## Core Pages
+- Homepage & 3D Runway: /
+- Complete Product Archive: /shop
+- Editorial Journal (Blogs & Fit Guides): /blog
+- Shopping Bag: /cart
+- Checkout: /checkout
+
+## Flagship Products
+- Air Jordan 12 Retro ($149.00, EU 40–46): /product/tatum-5-orbit-copy
+- Tatum 5 Orbit ($149.00, EU 40–46): /product/tatum-5-orbit
+- Luka 5 ($149.00, EU 40–46): /product/air-jordan-12-retro-copy
+- Reign Graphic Tee ($199.00, 280 GSM, S–XL): /product/tshirt
+- Atelier Crew Sweatshirt ($199.00, 460 GSM, S–XL): /product/sweatshirt
+- Starlight Hoodie Black ($199.00, 500 GSM, S–XL): /product/hoodie-black
+- Verdo Sweatshirt Plus ($199.00, 480 GSM, S–XL): /product/sweatshirt-plus
+- Studio Heather Hoodie ($199.00, 480 GSM, S–XL): /product/hoodie
+
+## Editorial Journal & AEO Guides
+- Inside the 500 GSM Fleece: /blog/inside-500-gsm-fleece-heavyweight-silhouettes
+- The Architecture of the 3-Piece Runway Uniform: /blog/architecture-of-3-piece-runway-uniform
+- EU Footwear Sizing & Proportions Fit Guide: /blog/eu-footwear-sizing-proportions-fit-guide
+- Quiet Streetwear 2027: Gallery White Aesthetics: /blog/quiet-streetwear-2027-gallery-white-aesthetics
